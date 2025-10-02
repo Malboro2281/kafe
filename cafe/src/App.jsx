@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import './App.css'
+import CoffeeList from './CoffeeList'
 
 
 function App() {
@@ -39,18 +40,11 @@ function App() {
 
 
   return (
-    <div>
-    <h1>Menu</h1>
-      {
-        coffeeData.map((coffee) =>
-          <div key={coffee.id}>
-            <h2>{coffee.nazwa}</h2>
-            <h3>{coffee.opis}</h3>
-            </div>
-        )
-      }
-    </div>
-  )
-}
+    <>
+      <h1>Menu</h1>
+      <CoffeeList list={coffeeData} />
+
+    </>
+)}
 
 export default App
